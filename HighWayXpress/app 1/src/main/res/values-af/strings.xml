@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Highway Xpress</string>
+    <string name="login">Teken in</string>
+    <string name="register">Registreer</string>
+    <string name="email">E‑pos</string>
+    <string name="password">Wagwoord</string>
+    <string name="display_name">Vertoon naam</string>
+    <string name="customer">Kliënt</string>
+    <string name="driver">Bestuurder</string>
+    <string name="settings">Instellings</string>
+    <string name="save_changes">Stoor veranderinge</string>
+    <string name="push_notifications">Stootkennisgewings</string>
+    <string name="language">Taal</string>
+</resources>

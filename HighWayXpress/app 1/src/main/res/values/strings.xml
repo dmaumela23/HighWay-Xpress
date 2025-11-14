@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Highway Xpress</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="display_name">Display name</string>
+    <string name="customer">Customer</string>
+    <string name="driver">Driver</string>
+    <string name="settings">Settings</string>
+    <string name="save_changes">Save changes</string>
+    <string name="push_notifications">Push notifications</string>
+    <string name="language">Language</string>
+</resources>
